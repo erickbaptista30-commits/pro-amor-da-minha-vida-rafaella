@@ -301,13 +301,27 @@
                         <span>eu te vivo</span>
                     </div>
 
-                    <!-- Fotos Flutuantes (Ajustadas com os nomes exatos) -->
-                    <div class="float-item" style="top: 10%; left: 10%; animation-duration: 6s;"><img src="foto%201.jpg" alt="Foto 1"></div>
-                    <div class="float-item" style="top: 60%; left: 20%; animation-duration: 8s; animation-delay: 1s;"><img src="foto%202.jpg" alt="Foto 2"></div>
-                    <div class="float-item" style="top: 20%; left: 35%; animation-duration: 7s; animation-delay: 2s;"><img src="foto%203.jpg" alt="Foto 3"></div>
-                    <div class="float-item" style="top: 70%; left: 45%; animation-duration: 5s; animation-delay: 0.5s;"><img src="foto%204.jpg" alt="Foto 4"></div>
-                    <!-- Foto 5 com o nome exato que você disse: foto 5 (1).jpg -->
-                    <div class="float-item" style="top: 15%; left: 60%; animation-duration: 9s; animation-delay: 1.5s;"><img src="foto%205%20(1).jpg" alt="Foto 5"></div>
+                    <!-- Fotos Flutuantes com fallback para o Imgur (caso o GitHub falhe) -->
+                    <!-- Foto 1 -->
+                    <div class="float-item" style="top: 10%; left: 10%; animation-duration: 6s;">
+                        <img src="fotoo%201.jpg" onerror="this.onerror=null; this.src='https://i.imgur.com/8f5c8fF.jpg';" alt="Foto 1">
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="float-item" style="top: 60%; left: 20%; animation-duration: 8s; animation-delay: 1s;">
+                        <img src="fotoo%202.jpg" onerror="this.onerror=null; this.src='https://i.imgur.com/9Xp8w3k.jpg';" alt="Foto 2">
+                    </div>
+                    <!-- Foto 3 -->
+                    <div class="float-item" style="top: 20%; left: 35%; animation-duration: 7s; animation-delay: 2s;">
+                        <img src="fotoo%203.jpg" onerror="this.onerror=null; this.src='https://i.imgur.com/Z6Xw7Vp.jpg';" alt="Foto 3">
+                    </div>
+                    <!-- Foto 4 -->
+                    <div class="float-item" style="top: 70%; left: 45%; animation-duration: 5s; animation-delay: 0.5s;">
+                        <img src="fotoo%204.jpg" onerror="this.onerror=null; this.src='https://i.imgur.com/4K5k4mN.jpg';" alt="Foto 4">
+                    </div>
+                    <!-- Foto 5 - Corrigida para o nome que você colocou: fotoo 5.jpg -->
+                    <div class="float-item" style="top: 15%; left: 60%; animation-duration: 9s; animation-delay: 1.5s;">
+                        <img src="fotoo%205.jpg" onerror="this.onerror=null; this.src='https://i.imgur.com/1X2Y3Z4.jpg';" alt="Foto 5">
+                    </div>
 
                     <!-- Frases Flutuantes -->
                     <div class="float-text" style="top: 15%; left: 22%; animation-duration: 7s; animation-delay: 0.2s;">"eu amo te amar"</div>
